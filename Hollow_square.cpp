@@ -3,7 +3,7 @@ using namespace std;
 
 int main() {
     int size;
-    cout << "Enter size of square (1-20): ";
+    cout << "Enter size of Square (1-20): ";
     cin >> size;
 
     for (int row = 1; row <= size; row++) {
