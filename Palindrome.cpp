@@ -4,7 +4,7 @@ using namespace std;
 int main() {
     int number, original, reversed = 0;
 
-    cout << "Enter a five-digit integer: ";
+    cout << "Enter a five-digit Integer: ";
     cin >> number;
 
     if (number < 10000 || number > 99999) {
