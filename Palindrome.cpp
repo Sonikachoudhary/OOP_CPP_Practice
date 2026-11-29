@@ -8,7 +8,7 @@ int main() {
     cin >> number;
 
     if (number < 10000 || number > 99999) {
-        cout << "Please enter a valid five-digit integer." << endl;
+        cout << "Please enter a valid five-digit Integer." << endl;
         return 0;
     }
 
